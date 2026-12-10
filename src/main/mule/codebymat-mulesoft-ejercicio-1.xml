@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core" xmlns="http://www.mulesoft.org/schema/mule/core"
+	xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd">
+	<flow name="mulesoft-curso-basico-1Flow" doc:id="f5ebbbe1-1324-4616-be0a-06da13e2a11b" >
+		<scheduler doc:name="Scheduler" doc:id="beb4cec4-f873-403b-8d8c-f78a85f0c841" >
+			<scheduling-strategy >
+				<fixed-frequency frequency="999999999" timeUnit="DAYS" startDelay="999999999"/>
+			</scheduling-strategy>
+		</scheduler>
+		<flow-ref doc:name="mulesoft-curso-basico-1Sub_Flow" doc:id="cfb019d1-791b-4397-b42b-428cf73c3351" name="mulesoft-curso-basico-1Sub_Flow"/>
+	</flow>
+	<sub-flow name="mulesoft-curso-basico-1Sub_Flow" doc:id="45ab8026-d52c-470c-b96f-31e56004d54c" >
+		<logger level="INFO" doc:name="mostrar mensaje" doc:id="64a1a57d-582d-4721-a4d9-8b33deb5e9b1" message="Hola Mundo!" />
+	</sub-flow>
+</mule>
